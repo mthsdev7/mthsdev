@@ -56,15 +56,6 @@ Apaixonado por desenvolver soluções que unem tecnologia, automação e intelig
 
 ---
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mthsdev7&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mthsdev7&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
 ## 🔥 Sequência de contribuições
 
 <p align="center">
