@@ -33,6 +33,7 @@ Apaixonado por desenvolver soluções que unem tecnologia, automação e intelig
 ![NodeJS](https://skillicons.dev/icons?i=nodejs)
 ![Express](https://skillicons.dev/icons?i=express)
 ![PHP](https://skillicons.dev/icons?i=php)
+![Python](https://skillicons.dev/icons?i=python)
 ![Prisma](https://skillicons.dev/icons?i=prisma)
 
 ### Banco de Dados
@@ -40,13 +41,18 @@ Apaixonado por desenvolver soluções que unem tecnologia, automação e intelig
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![SQLite](https://skillicons.dev/icons?i=sqlite)
 
-### Ferramentas
+### Ferramentas & Especialidades
 
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-![Docker](https://skillicons.dev/icons?i=docker)
-![VSCode](https://skillicons.dev/icons?i=vscode)
-![Postman](https://skillicons.dev/icons?i=postman)
+* 🤖 Inteligência Artificial (LLMs)
+* 🔗 APIs REST
+* ⚡ Automação de Processos
+* 💬 WhatsApp Cloud API
+* 🧠 Engenharia de Prompts
+* 🔄 Integração entre Sistemas
+* 🐳 Docker
+* 🌿 Git & GitHub
+* 📮 Postman
+* ☁️ Desenvolvimento de Saa
 
 ---
 
