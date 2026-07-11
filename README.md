@@ -64,14 +64,6 @@ Apaixonado por desenvolver soluções que unem tecnologia, automação e intelig
 
 ---
 
-## 🏆 Conquistas
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mthsdev7&theme=darkhub&no-frame=true&margin-w=15&row=1&column=6"/>
-</p>
-
----
-
 ## 📫 Contato
 
 * 💼 LinkedIn: https://linkedin.com/in/mthsdev
